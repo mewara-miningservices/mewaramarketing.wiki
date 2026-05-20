@@ -1,8 +1,8 @@
 
 <img width="1600" height="1204" alt="WhatsApp Image 2026-05-11 at 9 53 35 AM" src="https://github.com/user-attachments/assets/0074bc1e-ddbc-4500-8ecd-f184ff9950a0" />
-<img width="1600" height="1204" alt="WhatsApp Image 2026-05-11 at 9 53 35 AM" src="https://github.com/user-attachments/assets/0074bc1e-ddbc-4500-8ecd-f184ff9950a0" />
+
 <img width="1600" height="723" alt="WhatsApp Image 2026-05-13 at 11 31 48 AM" src="https://github.com/user-attachments/assets/a772a4ae-363e-42cc-b48c-c8bf7df67e00" />
-<img width="1600" height="723" alt="WhatsApp Image 2026-05-13 at 11 31 48 AM" src="https://github.com/user-attachments/assets/a772a4ae-363e-42cc-b48c-c8bf7df67e00" />
+
 
 To be honest when most people hear the word "blasting" they think of an explosion like something out of a movie. They picture dust clouds, flying boulders and shockwaves that rattle windows for miles.. They definitely do not want that happening near their homes or schools.
 
